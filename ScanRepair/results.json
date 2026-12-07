@@ -1,0 +1,79 @@
+{
+  "source": "Main-paper Table 2, blocks I and II",
+  "threshold_m": 0.02,
+  "evaluation_scenes": 8,
+  "rows": [
+    {
+      "model": "MiMo v2.6 Pro",
+      "effort": "Default",
+      "prompt": {
+        "glass": 5.95,
+        "metal": 9.42
+      },
+      "tool": {
+        "glass": 17.88,
+        "metal": 0.95
+      }
+    },
+    {
+      "model": "GLM 5.3 Flash",
+      "effort": "High",
+      "prompt": {
+        "glass": 6.04,
+        "metal": 8.07
+      },
+      "tool": {
+        "glass": 10.15,
+        "metal": 9.72
+      }
+    },
+    {
+      "model": "Qwen 3.8 Flash",
+      "effort": "Xhigh",
+      "prompt": {
+        "glass": 10.09,
+        "metal": 1.14
+      },
+      "tool": {
+        "glass": 9.54,
+        "metal": 6.22
+      }
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "effort": "High",
+      "prompt": {
+        "glass": 10.66,
+        "metal": 7.73
+      },
+      "tool": {
+        "glass": 2.22,
+        "metal": 2.77
+      }
+    },
+    {
+      "model": "DeepSeek v4.1 Flash",
+      "effort": "High",
+      "prompt": {
+        "glass": 11.99,
+        "metal": 22.47
+      },
+      "tool": {
+        "glass": 10.94,
+        "metal": 11.37
+      }
+    },
+    {
+      "model": "GPT-6 Astra",
+      "effort": "Xhigh",
+      "prompt": {
+        "glass": 59.44,
+        "metal": 63.47
+      },
+      "tool": {
+        "glass": 62.5,
+        "metal": 64.45
+      }
+    }
+  ]
+}

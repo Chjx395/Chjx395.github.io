@@ -1,0 +1,95 @@
+{
+  "indoor": [
+    {
+      "method": "GlassRecon",
+      "values": [
+        0.6156,
+        46.3,
+        null,
+        null,
+        0.6156,
+        46.3
+      ]
+    },
+    {
+      "method": "Seen2Scene",
+      "values": [
+        0.9871,
+        30.12,
+        0.8629,
+        21.69,
+        0.9814,
+        30.45
+      ]
+    },
+    {
+      "method": "DeepSeek v4.1 Flash (High)",
+      "values": [
+        1.3707,
+        61.62,
+        0.1091,
+        87.1,
+        1.3294,
+        62.78
+      ]
+    },
+    {
+      "method": "GPT6-Astra (Medium)",
+      "values": [
+        0.3461,
+        90.47,
+        0.057,
+        92.76,
+        0.3336,
+        90.8
+      ]
+    }
+  ],
+  "outdoor": [
+    {
+      "method": "GlassRecon",
+      "values": [
+        0.1685,
+        77.62,
+        null,
+        null,
+        0.1685,
+        77.62
+      ]
+    },
+    {
+      "method": "PatchScene",
+      "values": [
+        0.1696,
+        80.26,
+        0.3567,
+        50.26,
+        0.1748,
+        79.64
+      ]
+    },
+    {
+      "method": "DeepSeek v4.1 Flash (High)",
+      "values": [
+        0.5715,
+        80.42,
+        0.327,
+        64.63,
+        0.5145,
+        82.75
+      ]
+    },
+    {
+      "method": "GPT6-Astra (Medium)",
+      "values": [
+        0.0417,
+        98.32,
+        0.0805,
+        90.54,
+        0.0397,
+        98.6
+      ]
+    }
+  ],
+  "source": "Main-paper sec/tables/baseline_compare.tex, unchanged values"
+}

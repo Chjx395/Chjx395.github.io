@@ -1,0 +1,322 @@
+{
+  "format": "uint32 count; float32 xyz[count,3]; uint8 rgb[count,3]; little endian",
+  "methods": [
+    {
+      "id": "raw",
+      "label": "Raw Scan",
+      "source_method": null
+    },
+    {
+      "id": "astra_tool",
+      "label": "GPT6-Astra \u00b7 Tool",
+      "source_method": "gpt-6-astra_medium_skill"
+    },
+    {
+      "id": "astra_prompt",
+      "label": "GPT6-Astra \u00b7 Prompt",
+      "source_method": "gpt-6-astra_medium_prompt"
+    },
+    {
+      "id": "deepseek_tool",
+      "label": "DeepSeek v4.1 Flash \u00b7 Tool",
+      "source_method": "dsv4.1flash_high_skill"
+    },
+    {
+      "id": "deepseek_prompt",
+      "label": "DeepSeek v4.1 Flash \u00b7 Prompt",
+      "source_method": "dsv4.1flash_high_prompt"
+    },
+    {
+      "id": "mimo_tool",
+      "label": "MiMo v2.6 Pro \u00b7 Tool",
+      "source_method": "mimov2.6pro_default_skill"
+    },
+    {
+      "id": "mimo_prompt",
+      "label": "MiMo v2.6 Pro \u00b7 Prompt",
+      "source_method": "mimov2.6pro_default_prompt"
+    },
+    {
+      "id": "glm_tool",
+      "label": "GLM 5.3 Flash \u00b7 Tool",
+      "source_method": "glm5.3flash_high_skill"
+    },
+    {
+      "id": "qwen_tool",
+      "label": "Qwen 3.8 Flash \u00b7 Tool",
+      "source_method": "qwen3.8flash_xhigh_skill"
+    },
+    {
+      "id": "gemini_tool",
+      "label": "Gemini 3.8 Flash \u00b7 Tool",
+      "source_method": "gemini3.8flash_high_skill"
+    },
+    {
+      "id": "gt",
+      "label": "Ground Truth",
+      "source_method": "GT"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "999611113330",
+      "name": "Partitioned Hall",
+      "center_local_m": [
+        3.000124454498291,
+        -20.326139450073242,
+        -1.3500001430511475
+      ],
+      "extent_m": [
+        28.999618530273438,
+        50.347713470458984,
+        6.900000095367432
+      ],
+      "radius_m": 29.25525665283203,
+      "camera": {
+        "azimuth": 25,
+        "elevation": 28
+      },
+      "raw": {
+        "file": "assets/clouds/999611113330_raw.bin",
+        "count": 480000,
+        "bytes": 7200004
+      },
+      "methods": {
+        "astra_tool": {
+          "file": "assets/clouds/999611113330_astra_tool.bin",
+          "count": 164871,
+          "bytes": 2473069,
+          "categories": {
+            "glass": 141254,
+            "metal": 23617
+          }
+        },
+        "astra_prompt": {
+          "file": "assets/clouds/999611113330_astra_prompt.bin",
+          "count": 134742,
+          "bytes": 2021134,
+          "categories": {
+            "glass": 109892,
+            "metal": 24850
+          }
+        },
+        "deepseek_tool": {
+          "file": "assets/clouds/999611113330_deepseek_tool.bin",
+          "count": 45318,
+          "bytes": 679774,
+          "categories": {
+            "glass": 36960,
+            "metal": 8358
+          }
+        },
+        "deepseek_prompt": {
+          "file": "assets/clouds/999611113330_deepseek_prompt.bin",
+          "count": 31432,
+          "bytes": 471484,
+          "categories": {
+            "glass": 28476,
+            "metal": 2956
+          }
+        },
+        "mimo_tool": {
+          "file": "assets/clouds/999611113330_mimo_tool.bin",
+          "count": 31160,
+          "bytes": 467404,
+          "categories": {
+            "glass": 24480,
+            "metal": 6680
+          }
+        },
+        "mimo_prompt": {
+          "file": "assets/clouds/999611113330_mimo_prompt.bin",
+          "count": 46411,
+          "bytes": 696169,
+          "categories": {
+            "glass": 25110,
+            "metal": 21301
+          }
+        },
+        "glm_tool": {
+          "file": "assets/clouds/999611113330_glm_tool.bin",
+          "count": 33949,
+          "bytes": 509239,
+          "categories": {
+            "glass": 16491,
+            "metal": 17458
+          }
+        },
+        "qwen_tool": {
+          "file": "assets/clouds/999611113330_qwen_tool.bin",
+          "count": 130114,
+          "bytes": 1951714,
+          "categories": {
+            "glass": 114982,
+            "metal": 15132
+          }
+        },
+        "gemini_tool": {
+          "file": "assets/clouds/999611113330_gemini_tool.bin",
+          "count": 94037,
+          "bytes": 1410559,
+          "categories": {
+            "glass": 89958,
+            "metal": 4079
+          }
+        },
+        "gt": {
+          "file": "assets/clouds/999611113330_gt.bin",
+          "count": 199355,
+          "bytes": 2990329,
+          "categories": {
+            "glass": 177524,
+            "metal": 21831
+          }
+        }
+      },
+      "scan_cutaway_m": 2.1,
+      "bounds_min": [
+        -14.499809265136719,
+        -25.173856735229492,
+        -3.450000047683716
+      ],
+      "bounds_max": [
+        14.499809265136719,
+        25.173856735229492,
+        4.199999809265137
+      ]
+    },
+    {
+      "id": "999611162642",
+      "name": "Library",
+      "center_local_m": [
+        5.000011920928955,
+        -17.749950408935547,
+        9.737500190734863
+      ],
+      "extent_m": [
+        29.99996566772461,
+        41.49987030029297,
+        20.524999618530273
+      ],
+      "radius_m": 27.584020614624023,
+      "camera": {
+        "azimuth": 25,
+        "elevation": 28
+      },
+      "raw": {
+        "file": "assets/clouds/999611162642_raw.bin",
+        "count": 480000,
+        "bytes": 7200004
+      },
+      "methods": {
+        "astra_tool": {
+          "file": "assets/clouds/999611162642_astra_tool.bin",
+          "count": 277262,
+          "bytes": 4158934,
+          "categories": {
+            "glass": 260000,
+            "metal": 17262
+          }
+        },
+        "astra_prompt": {
+          "file": "assets/clouds/999611162642_astra_prompt.bin",
+          "count": 279727,
+          "bytes": 4195909,
+          "categories": {
+            "glass": 260000,
+            "metal": 19727
+          }
+        },
+        "deepseek_tool": {
+          "file": "assets/clouds/999611162642_deepseek_tool.bin",
+          "count": 260000,
+          "bytes": 3900004,
+          "categories": {
+            "glass": 260000,
+            "metal": 0
+          }
+        },
+        "deepseek_prompt": {
+          "file": "assets/clouds/999611162642_deepseek_prompt.bin",
+          "count": 283074,
+          "bytes": 4246114,
+          "categories": {
+            "glass": 260000,
+            "metal": 23074
+          }
+        },
+        "mimo_tool": {
+          "file": "assets/clouds/999611162642_mimo_tool.bin",
+          "count": 260000,
+          "bytes": 3900004,
+          "categories": {
+            "glass": 260000,
+            "metal": 0
+          }
+        },
+        "mimo_prompt": {
+          "file": "assets/clouds/999611162642_mimo_prompt.bin",
+          "count": 260000,
+          "bytes": 3900004,
+          "categories": {
+            "glass": 260000,
+            "metal": 0
+          }
+        },
+        "glm_tool": {
+          "file": "assets/clouds/999611162642_glm_tool.bin",
+          "count": 260000,
+          "bytes": 3900004,
+          "categories": {
+            "glass": 260000,
+            "metal": 0
+          }
+        },
+        "qwen_tool": {
+          "file": "assets/clouds/999611162642_qwen_tool.bin",
+          "count": 235073,
+          "bytes": 3526099,
+          "categories": {
+            "glass": 235073,
+            "metal": 0
+          }
+        },
+        "gemini_tool": {
+          "file": "assets/clouds/999611162642_gemini_tool.bin",
+          "count": 28489,
+          "bytes": 427339,
+          "categories": {
+            "glass": 28489,
+            "metal": 0
+          }
+        },
+        "gt": {
+          "file": "assets/clouds/999611162642_gt.bin",
+          "count": 277129,
+          "bytes": 4156939,
+          "categories": {
+            "glass": 260000,
+            "metal": 17129
+          }
+        }
+      },
+      "scan_cutaway_m": null,
+      "bounds_min": [
+        -14.999982833862305,
+        -20.749935150146484,
+        -10.262499809265137
+      ],
+      "bounds_max": [
+        14.999982833862305,
+        20.749935150146484,
+        10.262499809265137
+      ]
+    }
+  ],
+  "display_note": "Display samples of recorded outputs. Shared ROI, coordinate frame, camera, and sampling settings across methods. Partitioned Hall scan context uses the paper cutaway; predictions and GT retain full height. No fitting, smoothing, or GT-distance filtering.",
+  "model_settings": {
+    "GPT6-Astra": "Medium",
+    "DeepSeek v4.1 Flash": "High",
+    "MiMo v2.6 Pro": "Default"
+  }
+}

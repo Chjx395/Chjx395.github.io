@@ -1,0 +1,933 @@
+{
+  "created_utc": "2026-12-02T04:01:12.631113+00:00",
+  "scope": "Current ScanRepair paper figures and video_demo_v21 only. No generated experimental imagery. Original input files are unchanged.",
+  "images": [
+    {
+      "file": "teaser.webp",
+      "source": "paper/CVPR2027_ScanRepair/Images/teaser_rgb_left_editable.pdf",
+      "source_sha256": "2450496e136ff6c34b6c8afbde4797d418975f7ef1ca71df35900e0a90862502",
+      "sha256": "46e33c65b9f6828aff42a032bdb80a1bce2ea2239092205b36caf2461c949e03",
+      "width": 2400,
+      "height": 922,
+      "bytes": 805866,
+      "operation": "Page 1 rasterized at 2400 pixels wide with PyMuPDF; lossless WebP; full page, no crop or content edits.",
+      "page": 1
+    },
+    {
+      "file": "benchmark.webp",
+      "source": "paper/CVPR2027_ScanRepair/Images/benchmark_layout_source.pdf",
+      "source_sha256": "9847736ba862f05f3f9183f91844cb118f84f3cbd660514c6139aab34cdf1923",
+      "sha256": "447b2b049d7582b776683c27d64876be36c66ccfdb542ee59e6df2c9bd05eebf",
+      "width": 2400,
+      "height": 1265,
+      "bytes": 967260,
+      "operation": "Page 1 rasterized at 2400 pixels wide with PyMuPDF; lossless WebP; full page, no crop or content edits.",
+      "page": 1
+    },
+    {
+      "file": "framework.webp",
+      "source": "paper/CVPR2027_ScanRepair/Images/agent_framework_original_source.pdf",
+      "source_sha256": "3a7b6e372916f7c7ddfbb61b12b697b0cb4eca004ea603dca2dab5248a3dbd76",
+      "sha256": "d4cfe382e30fc2c5d8e33223b84f09a568233478c3496c41edfc00abaaa57038",
+      "width": 2400,
+      "height": 1024,
+      "bytes": 1037054,
+      "operation": "Page 1 rasterized at 2400 pixels wide with PyMuPDF; lossless WebP; full page, no crop or content edits.",
+      "page": 1
+    },
+    {
+      "file": "comparison.webp",
+      "source": "paper/CVPR2027_ScanRepair/Images/company_comparison.pdf",
+      "source_sha256": "0c712d5abb278f9796020052231a8dbf6160030c73393ae41ab4d06d7d4ac773",
+      "sha256": "cbcd687b91d453e2e46891e387741fbc7d88e1fe7e795812bddf219758d940f3",
+      "width": 2400,
+      "height": 1434,
+      "bytes": 1398720,
+      "operation": "Page 1 rasterized at 2400 pixels wide with PyMuPDF; lossless WebP; full page, no crop or content edits.",
+      "page": 1
+    },
+    {
+      "file": "handrail_raw.webp",
+      "source": "paper/video_demo_v21/assets/handrail_raw.png",
+      "source_sha256": "a3499d6896a4026c673ae4ab6e19c0e4a26b39eda6783ed9679c93923afc83bd",
+      "sha256": "4f9b3858970f7759e3e2fbadf36d0c440160e897cd15dd1730272ed4e519fc53",
+      "width": 1800,
+      "height": 900,
+      "bytes": 1027100,
+      "operation": "Lossless WebP conversion; original dimensions and full image framing preserved.",
+      "original_manifest_record": {
+        "asset": "handrail_raw.png",
+        "source": "paper/figure_v2/09_teaser_rgb_left/assets/pointcloud_01.png",
+        "source_sha256": "a3499d6896a4026c673ae4ab6e19c0e4a26b39eda6783ed9679c93923afc83bd",
+        "operation": "unchanged copy",
+        "model": null,
+        "asset_sha256": "a3499d6896a4026c673ae4ab6e19c0e4a26b39eda6783ed9679c93923afc83bd"
+      }
+    },
+    {
+      "file": "handrail_astra.webp",
+      "source": "paper/video_demo_v21/assets/handrail_astra.png",
+      "source_sha256": "765b20be59e51d3d4dc5714a2b73a199a6564c30316f2430c955295b75f9fa3c",
+      "sha256": "89e2c84c6634de21a5ade6ce6930d4b2c983c9901346d40351533b35eee6db96",
+      "width": 1800,
+      "height": 900,
+      "bytes": 513184,
+      "operation": "Lossless WebP conversion; original dimensions and full image framing preserved.",
+      "original_manifest_record": {
+        "asset": "handrail_astra.png",
+        "source": "paper/figure_v2/09_teaser_rgb_left/assets/pointcloud_02.png",
+        "source_sha256": "765b20be59e51d3d4dc5714a2b73a199a6564c30316f2430c955295b75f9fa3c",
+        "operation": "unchanged copy",
+        "model": "gpt-6-astra_medium_skill",
+        "asset_sha256": "765b20be59e51d3d4dc5714a2b73a199a6564c30316f2430c955295b75f9fa3c"
+      }
+    },
+    {
+      "file": "handrail_gt.webp",
+      "source": "paper/video_demo_v21/assets/handrail_gt.png",
+      "source_sha256": "0597ba1234b2c56325f228755c9526d60e0e90e6c13c6dd2ff0d749e7c930991",
+      "sha256": "e05cf78aa3af69ca614f0bae4b266673f32c471823a6fd5299ae29b30307e3ec",
+      "width": 1800,
+      "height": 900,
+      "bytes": 679664,
+      "operation": "Lossless WebP conversion; original dimensions and full image framing preserved.",
+      "original_manifest_record": {
+        "asset": "handrail_gt.png",
+        "source": "paper/figure_v2/09_teaser_rgb_left/assets/pointcloud_03.png",
+        "source_sha256": "0597ba1234b2c56325f228755c9526d60e0e90e6c13c6dd2ff0d749e7c930991",
+        "operation": "unchanged copy",
+        "model": null,
+        "asset_sha256": "0597ba1234b2c56325f228755c9526d60e0e90e6c13c6dd2ff0d749e7c930991"
+      }
+    },
+    {
+      "file": "incline_raw.webp",
+      "source": "paper/video_demo_v21/assets/incline_raw.png",
+      "source_sha256": "8e4b69a7740b559f65f68b366cfcf68845782546a9f388a3436feeeb461a6547",
+      "sha256": "37eb854603bc60622cecfc0bb8844fe2d6406c56e229cd8d3ba6252f06bfae18",
+      "width": 1800,
+      "height": 900,
+      "bytes": 779862,
+      "operation": "Lossless WebP conversion; original dimensions and full image framing preserved.",
+      "original_manifest_record": {
+        "asset": "incline_raw.png",
+        "source": "paper/figure_v2/09_teaser_rgb_left/assets/pointcloud_07.png",
+        "source_sha256": "8e4b69a7740b559f65f68b366cfcf68845782546a9f388a3436feeeb461a6547",
+        "operation": "unchanged copy",
+        "model": null,
+        "asset_sha256": "8e4b69a7740b559f65f68b366cfcf68845782546a9f388a3436feeeb461a6547"
+      }
+    },
+    {
+      "file": "incline_astra.webp",
+      "source": "paper/video_demo_v21/assets/incline_astra.png",
+      "source_sha256": "624d76343a0d336987e8782d4619456afb96e872bf7b01c495890e808e0044c4",
+      "sha256": "40eae983bd05071318c1507c74f60916147f6f6eb586e01b001d40e9951a32e1",
+      "width": 1800,
+      "height": 900,
+      "bytes": 192478,
+      "operation": "Lossless WebP conversion; original dimensions and full image framing preserved.",
+      "original_manifest_record": {
+        "asset": "incline_astra.png",
+        "source": "paper/figure_v2/09_teaser_rgb_left/assets/pointcloud_08.png",
+        "source_sha256": "624d76343a0d336987e8782d4619456afb96e872bf7b01c495890e808e0044c4",
+        "operation": "unchanged copy",
+        "model": "gpt-6-astra_medium_skill",
+        "asset_sha256": "624d76343a0d336987e8782d4619456afb96e872bf7b01c495890e808e0044c4"
+      }
+    },
+    {
+      "file": "incline_gt.webp",
+      "source": "paper/video_demo_v21/assets/incline_gt.png",
+      "source_sha256": "b12fb13a91cfca9384e9c86be07d837745e0e255bc5d64a57ff1ef87ab01e7e7",
+      "sha256": "947cbe78e4ff371f17bbf48c96476113dacf2c0c1e0857bcf75bc4e3e0b46740",
+      "width": 1800,
+      "height": 900,
+      "bytes": 271920,
+      "operation": "Lossless WebP conversion; original dimensions and full image framing preserved.",
+      "original_manifest_record": {
+        "asset": "incline_gt.png",
+        "source": "paper/figure_v2/09_teaser_rgb_left/assets/pointcloud_09.png",
+        "source_sha256": "b12fb13a91cfca9384e9c86be07d837745e0e255bc5d64a57ff1ef87ab01e7e7",
+        "operation": "unchanged copy",
+        "model": null,
+        "asset_sha256": "b12fb13a91cfca9384e9c86be07d837745e0e255bc5d64a57ff1ef87ab01e7e7"
+      }
+    },
+    {
+      "file": "scene_999611113330.webp",
+      "source": "paper/video_demo_v21/assets/scene_999611113330.png",
+      "source_sha256": "fcd4e4e46d09071d38f2272708b0fae657ca573489efd5999f603bb5769e35ab",
+      "sha256": "f1bf98e407b612da99507c30ebff620da56ac36dda556dc88a7a9b6e8af88e55",
+      "width": 640,
+      "height": 435,
+      "bytes": 13964,
+      "operation": "WebP quality 88; original dimensions and full image framing preserved.",
+      "scene_id": "999611113330",
+      "scene_name": "Partitioned Hall",
+      "original_manifest_record": {
+        "asset": "scene_999611113330.png",
+        "source": "raw_data/261101_recon/999611113330/output/developer_data/perspective/images/map_0/camera_0/1793519765.120615_1.jpg",
+        "source_sha256": "fdeef31667b5f7d45ad5ca45b386591600d15656a392d452f340c33aa855ef6b",
+        "crop_xyxy": [
+          0,
+          292,
+          640,
+          727
+        ],
+        "operation": "recorded RGB crop",
+        "asset_sha256": "fcd4e4e46d09071d38f2272708b0fae657ca573489efd5999f603bb5769e35ab"
+      }
+    },
+    {
+      "file": "scene_999611118213.webp",
+      "source": "paper/video_demo_v21/assets/scene_999611118213.png",
+      "source_sha256": "85b5fa3cfd2e32a3554d6252097b0a6588e6b144d033612a5fcb5095b2d30980",
+      "sha256": "1740d3b22e645b24c57f1da64bc7a35dfd0f51fe4f21be0f34ef02ac54bad2f2",
+      "width": 640,
+      "height": 435,
+      "bytes": 54752,
+      "operation": "WebP quality 88; original dimensions and full image framing preserved.",
+      "scene_id": "999611118213",
+      "scene_name": "Stairwell",
+      "original_manifest_record": {
+        "asset": "scene_999611118213.png",
+        "source": "raw_data/261101_recon/999611118213/output/developer_data/perspective/images/map_0/camera_0/1793518681.742446_1.jpg",
+        "source_sha256": "77bebb680e0f4e0488c5b574a6f4351830b0e8e79d2d240d5a2d73c67daca92a",
+        "crop_xyxy": [
+          0,
+          292,
+          640,
+          727
+        ],
+        "operation": "recorded RGB crop",
+        "asset_sha256": "85b5fa3cfd2e32a3554d6252097b0a6588e6b144d033612a5fcb5095b2d30980"
+      }
+    },
+    {
+      "file": "scene_999611192713.webp",
+      "source": "paper/video_demo_v21/assets/scene_999611192713.png",
+      "source_sha256": "ace3c18992633a390a3f283ffea58ab9e228e4531e7da3f9b3bf194eb7466fd5",
+      "sha256": "ac36bb949494f0adf8c647b4adad5a03d97c76cab278c2b2df097575022248e2",
+      "width": 640,
+      "height": 435,
+      "bytes": 21878,
+      "operation": "WebP quality 88; original dimensions and full image framing preserved.",
+      "scene_id": "999611192713",
+      "scene_name": "Office 1",
+      "original_manifest_record": {
+        "asset": "scene_999611192713.png",
+        "source": "raw_data/261101_recon/999611192713/output/developer_data/perspective/images/map_0/camera_1/1793519224.268238_0.jpg",
+        "source_sha256": "b82ca5395712c78868db45f631002e2a6f496fd7113c3d4c07e93e553ffa3852",
+        "crop_xyxy": [
+          0,
+          292,
+          640,
+          727
+        ],
+        "operation": "recorded RGB crop",
+        "asset_sha256": "ace3c18992633a390a3f283ffea58ab9e228e4531e7da3f9b3bf194eb7466fd5"
+      }
+    },
+    {
+      "file": "scene_999611134465.webp",
+      "source": "paper/video_demo_v21/assets/scene_999611134465.png",
+      "source_sha256": "c79a82806a710a923cede3cb0b64f144900b722ab852ffa186bc0a30da02cacf",
+      "sha256": "14fae0f1110b5dedd9ee86ea365ee697ea99eef00692bf8be4fb143314e982c9",
+      "width": 640,
+      "height": 435,
+      "bytes": 25360,
+      "operation": "WebP quality 88; original dimensions and full image framing preserved.",
+      "scene_id": "999611134465",
+      "scene_name": "Office 2",
+      "original_manifest_record": {
+        "asset": "scene_999611134465.png",
+        "source": "raw_data/261101_recon/999611134465/output/developer_data/perspective/images/map_0/camera_1/1793518417.831736_1.jpg",
+        "source_sha256": "ada88b80874b4479dae5f192ac323306a649356a57cd76d632e3bc1113bb5980",
+        "crop_xyxy": [
+          0,
+          292,
+          640,
+          727
+        ],
+        "operation": "recorded RGB crop",
+        "asset_sha256": "c79a82806a710a923cede3cb0b64f144900b722ab852ffa186bc0a30da02cacf"
+      }
+    },
+    {
+      "file": "scene_999610238259.webp",
+      "source": "paper/video_demo_v21/assets/scene_999610238259.png",
+      "source_sha256": "a7e3a69a82ac30b78e423f87443ecf291f7e1903ffabca548279c0781c9cb648",
+      "sha256": "1197c30c370cb281eedde69f215fcd881b0d24e41140a1d1d9318f1fdfd70625",
+      "width": 640,
+      "height": 435,
+      "bytes": 51778,
+      "operation": "WebP quality 88; original dimensions and full image framing preserved.",
+      "scene_id": "999610238259",
+      "scene_name": "Laboratory",
+      "original_manifest_record": {
+        "asset": "scene_999610238259.png",
+        "source": "raw_data/261101_recon/999610238259/output/developer_data/perspective/images/map_0/camera_0/1792757383.993967_2.jpg",
+        "source_sha256": "ca0e4ee25f6fc533bf1ff1cfb4ac8e64295eaa6ba560c7999a555108ffaa183b",
+        "crop_xyxy": [
+          0,
+          292,
+          640,
+          727
+        ],
+        "operation": "recorded RGB crop",
+        "asset_sha256": "a7e3a69a82ac30b78e423f87443ecf291f7e1903ffabca548279c0781c9cb648"
+      }
+    },
+    {
+      "file": "scene_999611531269.webp",
+      "source": "paper/video_demo_v21/assets/scene_999611531269.png",
+      "source_sha256": "e4540383b2e14636cea67a788db3adeb43edfbb470ee96b3b4981aac87a527b9",
+      "sha256": "b04296c8cf06a64005ebaffc028a0c46929e7a906e7cfeaddc35256b7f86f3b3",
+      "width": 640,
+      "height": 435,
+      "bytes": 58294,
+      "operation": "WebP quality 88; original dimensions and full image framing preserved.",
+      "scene_id": "999611531269",
+      "scene_name": "Exhibition Hall",
+      "original_manifest_record": {
+        "asset": "scene_999611531269.png",
+        "source": "raw_data/261101_recon/999611531269/output/developer_data/perspective/images/map_0/camera_0/1793871543.961015_2.jpg",
+        "source_sha256": "943e526cf5383c0519ca25d45f9ad0889b81a76839c53a9a060932d224985348",
+        "crop_xyxy": [
+          0,
+          292,
+          640,
+          727
+        ],
+        "operation": "recorded RGB crop",
+        "asset_sha256": "e4540383b2e14636cea67a788db3adeb43edfbb470ee96b3b4981aac87a527b9"
+      }
+    },
+    {
+      "file": "scene_999611532855.webp",
+      "source": "paper/video_demo_v21/assets/scene_999611532855.png",
+      "source_sha256": "14fa64eda750205acf8f62f1858be9a9a78adb17da0b8f6b3fcec225008e6e78",
+      "sha256": "7528f780fc07faaf5a882a9947220b3ac33246150b368d57cc61d5739df40358",
+      "width": 640,
+      "height": 435,
+      "bytes": 68702,
+      "operation": "WebP quality 88; original dimensions and full image framing preserved.",
+      "scene_id": "999611532855",
+      "scene_name": "Caf\u00e9 Frontage",
+      "original_manifest_record": {
+        "asset": "scene_999611532855.png",
+        "source": "raw_data/261101_recon/999611532855/output/developer_data/perspective/images/map_0/camera_0/1793869812.970025_2.jpg",
+        "source_sha256": "40a462f4896714b85ba5eeb8191d1d8065330405cc7889983a838a1018a81491",
+        "crop_xyxy": [
+          0,
+          292,
+          640,
+          727
+        ],
+        "operation": "recorded RGB crop",
+        "asset_sha256": "14fa64eda750205acf8f62f1858be9a9a78adb17da0b8f6b3fcec225008e6e78"
+      }
+    },
+    {
+      "file": "scene_999611162642.webp",
+      "source": "paper/video_demo_v21/assets/scene_999611162642.png",
+      "source_sha256": "ecab2d88f13571da10d297b168292055e5b05bfeb3bc33d6b1f7ff24a18811e2",
+      "sha256": "6716020bf477a94394dc94a9857e5d94926b2586aef28889397024de02c27f27",
+      "width": 640,
+      "height": 435,
+      "bytes": 48348,
+      "operation": "WebP quality 88; original dimensions and full image framing preserved.",
+      "scene_id": "999611162642",
+      "scene_name": "Library",
+      "original_manifest_record": {
+        "asset": "scene_999611162642.png",
+        "source": "raw_data/261101_recon/999611162642/output/developer_data/perspective/images/map_0/camera_0/1793520437.814851_2.jpg",
+        "source_sha256": "f5ace4dbca7261e9d2683d0d421c15c136f3153a394457906727e8665c0c78b3",
+        "crop_xyxy": [
+          0,
+          292,
+          640,
+          727
+        ],
+        "operation": "recorded RGB crop",
+        "asset_sha256": "ecab2d88f13571da10d297b168292055e5b05bfeb3bc33d6b1f7ff24a18811e2"
+      }
+    },
+    {
+      "file": "demo_poster.webp",
+      "source": "paper/video_demo_v21/final/ScanRepair_Poster.png",
+      "source_sha256": "febd56973711960b63bd841d6098a15a20140c3e81bc94ed6c0be77e1295ba51",
+      "sha256": "1976b00ece51c6b4f2af72ae7eff1f6b3f1381c7d3530eb77152359241b2b7af",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 179300,
+      "operation": "WebP quality 92; proportional maximum 1920 by 1080 resize; full image."
+    },
+    {
+      "file": "full_scene_poster.webp",
+      "source": "paper/video_demo_v21/final/Full_Scene_v21.mp4",
+      "source_sha256": "35e09eeec02cee3d680bf3cbab036d42831c27679eedb69e533b91cb456262d7",
+      "sha256": "415f519ed7442796161b88694684c04900a6004354756b26e9cb8f0ac82dc34b",
+      "width": 1280,
+      "height": 720,
+      "bytes": 93754,
+      "operation": "Original video frame at 6 seconds; proportional 1280 x 720 resize, WebP quality 92. No crop.",
+      "source_frame_time_seconds": 6
+    },
+    {
+      "file": "robot_application_poster.webp",
+      "source": "paper/video_demo_v21/final/Robot_Application_v21.mp4",
+      "source_sha256": "814af4a6d9bc6a6b3f826ecb7c3bdab89522396d20e5c63c5236a8c766bc9b88",
+      "sha256": "2812b5fe081851528782d03414b5b2473088fe00233c55e6e9bc7ceb571f88ba",
+      "width": 1280,
+      "height": 720,
+      "bytes": 73514,
+      "operation": "Original video frame at 13 seconds; proportional 1280 x 720 resize, WebP quality 92. No crop.",
+      "source_frame_time_seconds": 13
+    },
+    {
+      "file": "basketball_application_poster.webp",
+      "source": "paper/video_demo_v21/final/Basketball_Application_v21.mp4",
+      "source_sha256": "c05b80137adae44d644d10362fa784e405dda3fef406220b476ce5658eb60ce5",
+      "sha256": "a143ade30a3f118b857b0d3b52fa4292f5e4aa65dcbf8de9824b7921f6755108",
+      "width": 1280,
+      "height": 720,
+      "bytes": 60796,
+      "operation": "Original video frame at 7 seconds; proportional 1280 x 720 resize, WebP quality 92. No crop.",
+      "source_frame_time_seconds": 7
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "999611113330",
+      "name": "Partitioned Hall",
+      "asset": "scene_999611113330.webp"
+    },
+    {
+      "scene": "999611118213",
+      "name": "Stairwell",
+      "asset": "scene_999611118213.webp"
+    },
+    {
+      "scene": "999611192713",
+      "name": "Office 1",
+      "asset": "scene_999611192713.webp"
+    },
+    {
+      "scene": "999611134465",
+      "name": "Office 2",
+      "asset": "scene_999611134465.webp"
+    },
+    {
+      "scene": "999610238259",
+      "name": "Laboratory",
+      "asset": "scene_999610238259.webp"
+    },
+    {
+      "scene": "999611531269",
+      "name": "Exhibition Hall",
+      "asset": "scene_999611531269.webp"
+    },
+    {
+      "scene": "999611532855",
+      "name": "Caf\u00e9 Frontage",
+      "asset": "scene_999611532855.webp"
+    },
+    {
+      "scene": "999611162642",
+      "name": "Library",
+      "asset": "scene_999611162642.webp"
+    }
+  ],
+  "comparison_checks": {
+    "pair_dimensions": [
+      1800,
+      900
+    ],
+    "all_six_source_hashes_match_v21_manifest": true,
+    "output_transform": "Lossless conversion only; no resizing or cropping for either comparison group.",
+    "camera_and_crop_evidence": "The v21 manifest records unchanged copies from the same teaser asset group; render_video.py uses the incline raw and astra pair as a matched-view reveal. All images in both groups share exactly 1800 x 900 dimensions. No explicit per-image camera matrices for these six input images are present in the current paper or v21 provenance reviewed. Thus matching framing is retained, while exact camera identity is not independently certified.",
+    "rotating_clip_evidence": "video_demo_v21/src/render_video.py states that all methods share the same rotating camera and raw scan context; video_demo_v21/README.md documents the final 3.2-second attention outline and says source point clouds and method results are unchanged.",
+    "verified_decoded_pixels_identical_to_original_png": [
+      "handrail_raw.webp",
+      "handrail_astra.webp",
+      "handrail_gt.webp",
+      "incline_raw.webp",
+      "incline_astra.webp",
+      "incline_gt.webp"
+    ]
+  },
+  "videos": [
+    {
+      "file": "demo_720p.mp4",
+      "source": "paper/video_demo_v21/final/ScanRepair_Demo_v21_1080p.mp4",
+      "source_sha256": "f404eac39ae40d794554a78655c6266172cd8da22a97d2827fdf12ca893a680e",
+      "sha256": "01aabeb0c8c592a3f43d3eef846486caf4fe9257c3aef878990f3a04503c7a8e",
+      "bytes": 11458177,
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": 115.8,
+      "frames": 3474,
+      "fps": 30,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio": "Source has no audio; output remains silent.",
+      "operation": "Entire source clip transcoded to 1280x720 with Lanczos scale; libx264 medium preset CRF 23, maxrate 2000k, buffer 4000k, yuv420p, faststart; no crop, trim, or time remapping.",
+      "verification": {
+        "source_output_frame_counts_match": true,
+        "source_output_durations_match": true,
+        "source_output_frame_rates_match": true,
+        "full_decode_errors": 0,
+        "faststart_moov_before_mdat": true
+      },
+      "mp4_atoms": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 42856
+        },
+        {
+          "type": "free",
+          "offset": 42888,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 42896,
+          "bytes": 11415281
+        }
+      ]
+    },
+    {
+      "file": "full_scene_720p.mp4",
+      "source": "paper/video_demo_v21/final/Full_Scene_v21.mp4",
+      "source_sha256": "35e09eeec02cee3d680bf3cbab036d42831c27679eedb69e533b91cb456262d7",
+      "sha256": "8bbc9c9f238219942175f42bb9a3e66d7ec5b17048e521374daca1dd29b91df9",
+      "bytes": 3349480,
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": 12.8,
+      "frames": 384,
+      "fps": 30,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio": "Source has no audio; output remains silent.",
+      "operation": "Entire source clip transcoded to 1280x720 with Lanczos scale; libx264 medium preset CRF 23, maxrate 2000k, buffer 4000k, yuv420p, faststart; no crop, trim, or time remapping.",
+      "verification": {
+        "source_output_frame_counts_match": true,
+        "source_output_durations_match": true,
+        "source_output_frame_rates_match": true,
+        "full_decode_errors": 0,
+        "faststart_moov_before_mdat": true
+      },
+      "mp4_atoms": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 5383
+        },
+        {
+          "type": "free",
+          "offset": 5415,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 5423,
+          "bytes": 3344057
+        }
+      ]
+    },
+    {
+      "file": "robot_application_720p.mp4",
+      "source": "paper/video_demo_v21/final/Robot_Application_v21.mp4",
+      "source_sha256": "814af4a6d9bc6a6b3f826ecb7c3bdab89522396d20e5c63c5236a8c766bc9b88",
+      "sha256": "b95dc7871f86bb079c01a352642a8b838054440f3f66e2e8e1eabfb9452239ac",
+      "bytes": 1727849,
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": 25.0,
+      "frames": 750,
+      "fps": 30,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio": "Source has no audio; output remains silent.",
+      "operation": "Entire source clip transcoded to 1280x720 with Lanczos scale; libx264 medium preset CRF 24, maxrate 1600k, buffer 3200k, yuv420p, faststart; no crop, trim, or time remapping.",
+      "verification": {
+        "source_output_frame_counts_match": true,
+        "source_output_durations_match": true,
+        "source_output_frame_rates_match": true,
+        "full_decode_errors": 0,
+        "faststart_moov_before_mdat": true
+      },
+      "mp4_atoms": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 9627
+        },
+        {
+          "type": "free",
+          "offset": 9659,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 9667,
+          "bytes": 1718182
+        }
+      ]
+    },
+    {
+      "file": "basketball_application_720p.mp4",
+      "source": "paper/video_demo_v21/final/Basketball_Application_v21.mp4",
+      "source_sha256": "c05b80137adae44d644d10362fa784e405dda3fef406220b476ce5658eb60ce5",
+      "sha256": "1911f27a525aa2757e42564c1a1cec0a7a6ab57619c417af1043c3b432f4d3a1",
+      "bytes": 1011455,
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": 18.0,
+      "frames": 540,
+      "fps": 30,
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio": "Source has no audio; output remains silent.",
+      "operation": "Entire source clip transcoded to 1280x720 with Lanczos scale; libx264 medium preset CRF 23, maxrate 1400k, buffer 2800k, yuv420p, faststart; no crop, trim, or time remapping.",
+      "verification": {
+        "source_output_frame_counts_match": true,
+        "source_output_durations_match": true,
+        "source_output_frame_rates_match": true,
+        "full_decode_errors": 0,
+        "faststart_moov_before_mdat": true
+      },
+      "mp4_atoms": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 7059
+        },
+        {
+          "type": "free",
+          "offset": 7091,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 7099,
+          "bytes": 1004356
+        }
+      ]
+    }
+  ],
+  "asset_bytes": 25970509,
+  "review": "Four paper figures, matched handrail pair, and three video posters visually inspected. Six comparison WebPs decoded pixel-exactly to PNGs. All four MP4s fully decode without errors; frames, fps, and durations match source; moov precedes mdat.",
+  "homepage_revision": "2026-12-06 v8: applications separated, unified benchmark, Library-only initial release.",
+  "additional_assets": [
+    {
+      "file": "depth_comparison.webp",
+      "source": "CVPR2027_ScanRepair/Images/comparison_two_samples_selectable_caption.pdf",
+      "operation": "Render the same crop as the manuscript (90 bp bottom caption removed), 2400 pixels wide."
+    }
+  ],
+  "interactive_geometry": {
+    "manifest": "clouds/manifest.json",
+    "approved_scene_ids": [
+      "999611113330",
+      "999611162642"
+    ],
+    "methods": 9,
+    "reference": "GT",
+    "source": "Recorded method outputs and GT used in paper rotation comparisons",
+    "display": "Common ROI and coordinate frame; spatial point sampling; no geometry fitting or GT-distance filtering"
+  },
+  "webm_fallbacks": [
+    {
+      "file": "demo_720p.webm",
+      "source": "demo_720p.mp4",
+      "operation": "Full-length VP9 WebM browser compatibility transcode; no crop, trim, or time remapping. Original MP4 retained.",
+      "sha256": "bec014d49f8d6265b740e23eff9ee9a3317bfebb992d776c49a870eed4035f60",
+      "bytes": 14702242,
+      "media": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 720
+          }
+        ],
+        "format": {
+          "duration": "115.800000"
+        }
+      }
+    },
+    {
+      "file": "full_scene_720p.webm",
+      "source": "full_scene_720p.mp4",
+      "operation": "Full-length VP9 WebM browser compatibility transcode; no crop, trim, or time remapping. Original MP4 retained.",
+      "sha256": "3eb264c4f4d77b108e9dfbd25e27e2d9d81d5f9e2717195dce8b8fbe0a6fe679",
+      "bytes": 3703420,
+      "media": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 720
+          }
+        ],
+        "format": {
+          "duration": "12.800000"
+        }
+      }
+    }
+  ],
+  "dataset_gallery": {
+    "scene_count": 8,
+    "images_per_scene": [
+      "RGB-colored raw point cloud",
+      "Raw point-cloud context with GT labels"
+    ],
+    "point_cloud_images": "Native raster images extracted from paper/CVPR2027_ScanRepair/Images/dataset.pdf, via paper/video_demo_v21/assets/benchmark_{scene}_{raw,gt}.png; lossless WebP conversion.",
+    "pixel_identity_verified": true,
+    "initial_release_scene_ids": [
+      "999611113330",
+      "999611162642"
+    ],
+    "raw_image_checks": [
+      {
+        "scene": "999610238259",
+        "source": "/data2/jiaxing/code/glass_recon/paper/video_demo_v21/assets/benchmark_999610238259_raw.png",
+        "source_figure": "CVPR2027_ScanRepair/Images/dataset.pdf",
+        "source_figure_sha256": "a166397aa77ed52bbdc0a94d6790213802b0721b6c8dfe94697ccc389f50c19f",
+        "file": "assets/dataset/999610238259_raw.webp",
+        "pixel_identical": true
+      },
+      {
+        "scene": "999611113330",
+        "source": "/data2/jiaxing/code/glass_recon/paper/video_demo_v21/assets/benchmark_999611113330_raw.png",
+        "source_figure": "CVPR2027_ScanRepair/Images/dataset.pdf",
+        "source_figure_sha256": "a166397aa77ed52bbdc0a94d6790213802b0721b6c8dfe94697ccc389f50c19f",
+        "file": "assets/dataset/999611113330_raw.webp",
+        "pixel_identical": true
+      },
+      {
+        "scene": "999611118213",
+        "source": "/data2/jiaxing/code/glass_recon/paper/video_demo_v21/assets/benchmark_999611118213_raw.png",
+        "source_figure": "CVPR2027_ScanRepair/Images/dataset.pdf",
+        "source_figure_sha256": "a166397aa77ed52bbdc0a94d6790213802b0721b6c8dfe94697ccc389f50c19f",
+        "file": "assets/dataset/999611118213_raw.webp",
+        "pixel_identical": true
+      },
+      {
+        "scene": "999611134465",
+        "source": "/data2/jiaxing/code/glass_recon/paper/video_demo_v21/assets/benchmark_999611134465_raw.png",
+        "source_figure": "CVPR2027_ScanRepair/Images/dataset.pdf",
+        "source_figure_sha256": "a166397aa77ed52bbdc0a94d6790213802b0721b6c8dfe94697ccc389f50c19f",
+        "file": "assets/dataset/999611134465_raw.webp",
+        "pixel_identical": true
+      },
+      {
+        "scene": "999611162642",
+        "source": "/data2/jiaxing/code/glass_recon/paper/video_demo_v21/assets/benchmark_999611162642_raw.png",
+        "source_figure": "CVPR2027_ScanRepair/Images/dataset.pdf",
+        "source_figure_sha256": "a166397aa77ed52bbdc0a94d6790213802b0721b6c8dfe94697ccc389f50c19f",
+        "file": "assets/dataset/999611162642_raw.webp",
+        "pixel_identical": true
+      },
+      {
+        "scene": "999611192713",
+        "source": "/data2/jiaxing/code/glass_recon/paper/video_demo_v21/assets/benchmark_999611192713_raw.png",
+        "source_figure": "CVPR2027_ScanRepair/Images/dataset.pdf",
+        "source_figure_sha256": "a166397aa77ed52bbdc0a94d6790213802b0721b6c8dfe94697ccc389f50c19f",
+        "file": "assets/dataset/999611192713_raw.webp",
+        "pixel_identical": true
+      },
+      {
+        "scene": "999611531269",
+        "source": "/data2/jiaxing/code/glass_recon/paper/video_demo_v21/assets/benchmark_999611531269_raw.png",
+        "source_figure": "CVPR2027_ScanRepair/Images/dataset.pdf",
+        "source_figure_sha256": "a166397aa77ed52bbdc0a94d6790213802b0721b6c8dfe94697ccc389f50c19f",
+        "file": "assets/dataset/999611531269_raw.webp",
+        "pixel_identical": true
+      },
+      {
+        "scene": "999611532855",
+        "source": "/data2/jiaxing/code/glass_recon/paper/video_demo_v21/assets/benchmark_999611532855_raw.png",
+        "source_figure": "CVPR2027_ScanRepair/Images/dataset.pdf",
+        "source_figure_sha256": "a166397aa77ed52bbdc0a94d6790213802b0721b6c8dfe94697ccc389f50c19f",
+        "file": "assets/dataset/999611532855_raw.webp",
+        "pixel_identical": true
+      }
+    ]
+  },
+  "v8_video_split": {
+    "source": "paper/video_demo_v21/final/ScanRepair_Demo_v21_1080p.mp4",
+    "overview_segments_seconds": [
+      [
+        0,
+        66.8
+      ],
+      [
+        111.8,
+        115.8
+      ]
+    ],
+    "application_sources": [
+      "paper/video_demo_v21/final/Robot_Application_v21.mp4",
+      "paper/video_demo_v21/final/Basketball_Application_v21.mp4"
+    ],
+    "outputs": [
+      {
+        "file": "overview_720p.mp4",
+        "sha256": "2b240a198ec3de58c3d1efee3648cb71f42ebdd959a2ee00d111c06abf0cf836",
+        "bytes": 8290392,
+        "media": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "format": {
+            "duration": "70.800000"
+          }
+        },
+        "full_decode_errors": 0
+      },
+      {
+        "file": "overview_720p.webm",
+        "sha256": "a66f96005aea0fa40cff62f44aece38b4399d54e461c7da436b604e2f97a701a",
+        "bytes": 9781950,
+        "media": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "vp9",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "format": {
+            "duration": "70.800000"
+          }
+        },
+        "full_decode_errors": 0
+      },
+      {
+        "file": "robot_application_720p.mp4",
+        "sha256": "b95dc7871f86bb079c01a352642a8b838054440f3f66e2e8e1eabfb9452239ac",
+        "bytes": 1727849,
+        "media": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "format": {
+            "duration": "25.000000"
+          }
+        },
+        "full_decode_errors": 0
+      },
+      {
+        "file": "robot_application_720p.webm",
+        "sha256": "874c82621d9932016b5a5199150680dd2a93a75e437295d076885e5113e9425b",
+        "bytes": 4513362,
+        "media": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "vp9",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "format": {
+            "duration": "25.000000"
+          }
+        },
+        "full_decode_errors": 0
+      },
+      {
+        "file": "basketball_application_720p.mp4",
+        "sha256": "1911f27a525aa2757e42564c1a1cec0a7a6ab57619c417af1043c3b432f4d3a1",
+        "bytes": 1011455,
+        "media": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "format": {
+            "duration": "18.000000"
+          }
+        },
+        "full_decode_errors": 0
+      },
+      {
+        "file": "basketball_application_720p.webm",
+        "sha256": "1dd87cb77ffac841218bae04c2f0d0bca0b1057ee4d37ac0289ee3db09fdd143",
+        "bytes": 1171694,
+        "media": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "vp9",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "format": {
+            "duration": "18.000000"
+          }
+        },
+        "full_decode_errors": 0
+      }
+    ],
+    "original_source_videos_preserved": true
+  },
+  "initial_download_scene_ids": [
+    "999611162642"
+  ],
+  "github_pages_release": {
+    "url": "https://chjx395.github.io/ScanRepair/",
+    "date": "2026-12-07",
+    "paper": "ScanRepair_arXiv_v12.pdf",
+    "unused_video_copies_omitted": [
+      "demo_720p.mp4",
+      "demo_720p.webm",
+      "full_scene_720p.mp4",
+      "full_scene_720p.webm"
+    ]
+  }
+}
