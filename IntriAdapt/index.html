@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#fcfcfd" name="theme-color"/>
+<meta content="IntriAdapt uses known camera intrinsics to adapt geometry foundation models without depth supervision. Adapt on a short sequence, then generalize to unseen scenes from the same camera." name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="IntriAdapt — Geometry that adapts to your camera" property="og:title"/>
+<meta content="Intrinsic-guided test-time adaptation for metric geometry estimation. A lightweight update. Better geometry. Generalization across scenes from the same camera." property="og:description"/>
+<meta content="https://chjx395.github.io/IntriAdapt" property="og:url"/>
+<meta content="https://chjx395.github.io/IntriAdapt/assets/figures/fig_01_teaser.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="IntriAdapt: Generalizable Intrinsic-Guided Test-Time Adaptation for Metric Geometry Estimation" name="citation_title"/>
+<meta content="Jiaxing Chen" name="citation_author"/>
+<meta content="Zizheng Yan" name="citation_author"/>
+<meta content="Jingyu Zhuang" name="citation_author"/>
+<meta content="Jinwei Chen" name="citation_author"/>
+<meta content="Shuguang Cui" name="citation_author"/>
+<meta content="Guanying Chen" name="citation_author"/>
+<meta content="Qingnan Fan" name="citation_author"/>
+<meta content="https://arxiv.org/pdf/2610.24607" name="citation_pdf_url"/>
+<link href="https://chjx395.github.io/IntriAdapt/" rel="canonical"/>
+<title>IntriAdapt · Intrinsic-Guided Test-Time Adaptation</title>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="site-data.js"></script>
+<script defer="" src="app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="nav-shell">
+<a aria-label="IntriAdapt home" class="brand" href="#top">
+<svg aria-hidden="true" class="brand-mark" fill="none" height="30" viewbox="0 0 32 32" width="30"><path d="M5 26 25 5M5 26 28 17M5 26 17 4" stroke="currentColor" stroke-width="1.6"></path><circle cx="5" cy="26" fill="currentColor" r="3.2"></circle><path d="m14 7 12 1 1 12-12-1Z" fill="var(--accent)" fill-opacity=".13" stroke="var(--accent)" stroke-width="1.7"></path></svg>
+<span>IntriAdapt<span class="brand-period">.</span></span>
+</a>
+<button aria-controls="main-nav" aria-expanded="false" class="menu-toggle" type="button">Menu <span aria-hidden="true">☰</span></button>
+<nav aria-label="Main navigation" id="main-nav"><a href="#visuals">Visuals</a><a href="#method">Method</a><a href="#results">Quantitative</a><a href="#qualitative">Qualitative</a><a href="#citation">Citation</a><a class="nav-paper" href="https://arxiv.org/abs/2610.24607" rel="noopener" target="_blank">Paper</a></nav>
+</div></header>
+<main id="main">
+<section aria-labelledby="project-name" class="hero container" id="top">
+<h1 id="project-name">Intri<span>Adapt</span></h1>
+<p class="paper-title">Generalizable Intrinsic-Guided Test-Time Adaptation<br class="desktop-break"/> for Metric Geometry Estimation</p>
+<div aria-label="Authors" class="authors">
+<span>Jiaxing Chen<sup>1,†</sup></span><span>Zizheng Yan<sup>2,†</sup></span><span>Jingyu Zhuang<sup>2</sup></span><span>Jinwei Chen<sup>2</sup></span><span>Shuguang Cui<sup>1</sup></span><span>Guanying Chen<sup>3,‡</sup></span><span>Qingnan Fan<sup>2</sup></span>
+</div>
+<div class="affiliations"><span><sup>1</sup> CUHK-Shenzhen</span><span><sup>2</sup> vivo BlueImage Lab</span><span><sup>3</sup> Sun Yat-sen University</span></div>
+<p class="author-notes">† Equal contribution <span>‡ Corresponding author</span></p>
+<div class="hero-actions">
+<a class="button primary" href="https://arxiv.org/abs/2610.24607" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" viewbox="0 0 20 20"><path d="M5 2.5h7l3 3V17H5zM11.5 2.5v4H15M7.5 10h5M7.5 13h5" stroke="currentColor" stroke-linejoin="round" stroke-width="1.4"></path></svg>Read the paper</a>
+<a class="button" href="https://github.com/Chjx395/IntriAdapt" rel="noopener" target="_blank">Code</a>
+</div>
+<figure class="teaser figure-panel">
+<button aria-label="Enlarge the IntriAdapt overview" class="zoomable" data-caption="Adapt on a target-camera sequence, then use the same adapter for unseen images from that camera." data-zoom="fig_01_teaser">
+<img alt="A short camera sequence trains a LoRA adapter. On unseen images from the same camera, the adapted model reduces ray-angle and metric depth errors." fetchpriority="high" height="826" src="assets/figures/fig_01_teaser.webp" width="1800"/>
+<span aria-hidden="true" class="zoom-hint">View full resolution <span>⊕</span></span>
+</button>
+<figcaption class="teaser-takeaway"><p>IntriAdapt adapts geometry models using known camera intrinsics and generalizes to unseen sequences from the same camera.</p><p>Even with known intrinsics, vanilla inference can have <strong>large polar-angle errors</strong>. IntriAdapt uses this calibration to <strong>improve metric depth accuracy</strong>.</p></figcaption>
+</figure>
+</section>
+<section aria-labelledby="visuals-heading" class="section container" id="visuals">
+<h2 id="visuals-heading">Visual Results</h2>
+<div class="comparison-toolbar">
+<div aria-label="Example scene" class="tab-group scene-tabs" role="tablist"><button aria-controls="comparison-panel" aria-selected="true" data-scene="Metropolis" id="scene-Metropolis" role="tab">Metropolis</button><button aria-controls="comparison-panel" aria-selected="false" data-scene="DIODE" id="scene-DIODE" role="tab" tabindex="-1">DIODE</button><button aria-controls="comparison-panel" aria-selected="false" data-scene="KITTI_09_26" id="scene-KITTI_09_26" role="tab" tabindex="-1">KITTI</button></div>
+<div class="metric-control"><label for="error-kind">Compare</label><div class="select-wrap"><select id="error-kind"><option value="depth">Depth error</option><option value="ray">Ray-angle error</option></select><span aria-hidden="true">⌄</span></div></div>
+</div>
+<div aria-labelledby="scene-Metropolis" class="comparison-panel" id="comparison-panel" role="tabpanel">
+<div class="scene-input"><div class="panel-label"><span>Input image</span><span id="scene-dataset">Metropolis</span></div><div class="input-frame"><img alt="Held-out street scene from Metropolis" height="1024" id="comparison-rgb" loading="lazy" src="assets/comparisons/Metropolis_rgb.webp" width="1024"/></div></div>
+<div class="comparison-output"><div class="panel-label"><span>MoGe2* <strong id="mae-baseline">MAE 50.18 m</strong></span><span class="ours-label">IntriAdapt* <strong id="mae-ours">MAE 17.65 m</strong></span></div>
+<div class="comparison-images" id="comparison-images" style="--split:50%">
+<img alt="IntriAdapt metric depth error map" height="1024" id="comparison-after" loading="lazy" src="assets/comparisons/Metropolis_depth_ours.webp" width="1024"/>
+<div class="comparison-before"><img alt="MoGe2 metric depth error map" height="1024" id="comparison-before" loading="lazy" src="assets/comparisons/Metropolis_depth_baseline.webp" width="1024"/></div>
+<div aria-hidden="true" class="comparison-divider"><span>Ⅱ</span></div>
+<span aria-hidden="true" class="comparison-tag tag-before">MoGe2*</span><span aria-hidden="true" class="comparison-tag tag-after">IntriAdapt*</span>
+</div>
+<label class="slider-label" for="comparison-slider"><span>Reveal adapted result</span><span id="slider-value">50%</span></label><input aria-label="Reveal adapted result, percent" aria-valuetext="50 percent adapted result visible" id="comparison-slider" max="100" min="0" type="range" value="50"/>
+</div>
+</div>
+<div class="comparison-note"><div class="color-key"><span>Lower error</span><span aria-hidden="true" class="color-gradient"></span><span>Higher error</span></div><p id="comparison-note">Depth MAE (m), without scale/shift alignment. Shared log color scale; black = invalid.</p></div>
+<noscript><p class="note">Enable JavaScript to switch scenes and drag the comparison divider.</p></noscript>
+</section>
+<section aria-labelledby="method-heading" class="section container" id="method">
+<h2 id="method-heading">Method</h2>
+<figure class="figure-panel method-figure">
+<button aria-label="Enlarge the method diagram" class="zoomable" data-caption="IntriAdapt minimizes a ray-map residual with LoRA on a frozen geometry backbone." data-zoom="fig_03_method"><img alt="Input image passes through a frozen ViT with LoRA to predict points, recover a camera-space point map, and optimize agreement between predicted and intrinsic-defined ray maps." height="367" loading="lazy" src="assets/figures/fig_03_method.webp" width="1800"/><span aria-hidden="true" class="zoom-hint">View full resolution <span>⊕</span></span></button>
+<figcaption>LoRA adaptation aligns predicted viewing rays with rays defined by the known camera intrinsics.</figcaption></figure>
+</section>
+<section aria-labelledby="results-heading" class="section container" id="results">
+<h2 id="results-heading">Quantitative Comparison</h2>
+<div class="results-toolbar"><div aria-label="Evaluation protocol" class="tab-group result-tabs" role="tablist"><button aria-controls="result-panel" aria-selected="true" data-protocol="sequence" id="protocol-sequence" role="tab">Cross-sequence</button><button aria-controls="result-panel" aria-selected="false" data-protocol="single" id="protocol-single" role="tab" tabindex="-1">Single-image</button></div><span class="benchmark-label" id="benchmark-label">6 benchmarks · ScanNet excluded</span></div>
+<div aria-labelledby="protocol-sequence" id="result-panel" role="tabpanel">
+<div aria-label="Benchmark results table" class="table-scroll" role="region" tabindex="0">
+<table><caption class="visually-hidden" id="table-caption">Metric scores from main paper Table III</caption><thead><tr><th scope="col">Method</th><th scope="col">Metric Point Rel ↓</th><th scope="col">Metric Depth Rel ↓</th><th scope="col">Avg. rank ↓</th></tr></thead><tbody id="benchmark-body"><tr><th scope="row">VideoDA</th><td>—</td><td>—</td><td>10.83</td></tr><tr><th scope="row">DA3</th><td>—</td><td>15.94</td><td>6.58</td></tr><tr><th scope="row">UniDepthV2</th><td>15.83</td><td>29.74</td><td>5.50</td></tr><tr><th scope="row">MoGe2</th><td>9.48</td><td>16.42</td><td>5.04</td></tr><tr><th scope="row">VGGT</th><td>—</td><td>—</td><td>7.83</td></tr><tr><th scope="row">MapAnything</th><td>60.63</td><td>75.13</td><td>7.06</td></tr><tr><th scope="row">DA3-Nested</th><td>12.31</td><td>21.53</td><td>4.51</td></tr><tr><th scope="row">UniDepthV2*</th><td>12.66</td><td>22.14</td><td>3.53</td></tr><tr><th scope="row">MoGe2*</th><td>9.25</td><td>13.92</td><td>4.18</td></tr><tr><th scope="row">MapAnything*</th><td>48.41</td><td>67.88</td><td>5.74</td></tr><tr class="our-row"><th scope="row">IntriAdapt*</th><td>8.37</td><td>12.47</td><td>2.79</td></tr></tbody></table>
+</div>
+<p class="protocol-note" id="protocol-note">Adapt on one sequence; evaluate on held-out sequences from the same camera.</p>
+</div>
+<div class="results-foot"><p>Rel × 100; lower is better. * Known intrinsics. Rank uses the paper’s full metric set.</p></div>
+<figure class="figure-panel cross-model-figure"><button aria-label="Enlarge the cross-model results" class="zoomable" data-caption="Cross-model adaptation on seven benchmarks, using the protocol of Appendix Table XI." data-zoom="fig_06_cross_model"><img alt="Metric point and depth errors before and after IntriAdapt for MoGe2, UniDepthV2 and MapAnything." loading="lazy" src="assets/figures/fig_06_cross_model.webp"/><span aria-hidden="true" class="zoom-hint">View full resolution <span>⊕</span></span></button><figcaption>Seven-benchmark averages for MoGe2, UniDepthV2, and MapAnything (Appendix Table XI).</figcaption></figure></section>
+<section aria-labelledby="qualitative-heading" class="section container" id="qualitative">
+<h2 id="qualitative-heading">Qualitative Comparison</h2>
+<figure class="figure-panel qualitative-figure"><button aria-label="Enlarge the qualitative comparisons" class="zoomable" data-caption="Metric depth errors and point clouds across geometry models. The error range is shared across methods for each sample." data-zoom="fig_05_qualitative"><img alt="Depth errors and point clouds comparing IntriAdapt with MoGe2, UniDepthV2, DA3-Nested, and MapAnything." height="1420" loading="lazy" src="assets/figures/fig_05_qualitative.webp" width="1800"/><span aria-hidden="true" class="zoom-hint">View full resolution <span>⊕</span></span></button><figcaption>Metric depth errors and point clouds, with a shared error scale for each sample.</figcaption></figure>
+</section>
+<section aria-labelledby="citation-heading" class="section container citation-section" id="citation">
+<h2 id="citation-heading">BibTeX</h2>
+<div class="citation-code"><button class="copy-button" id="copy-citation" type="button">Copy BibTeX</button><pre><code id="bibtex">@misc{chen2026intriadapt,
+  title={IntriAdapt: Generalizable Intrinsic-Guided
+         Test-Time Adaptation for Metric Geometry Estimation},
+  author={Chen, Jiaxing and Yan, Zizheng and Zhuang, Jingyu
+          and Chen, Jinwei and Cui, Shuguang and Chen, Guanying
+          and Fan, Qingnan},
+  year={2026},
+  eprint={2610.24607},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2610.24607}
+}</code></pre><span aria-live="polite" class="visually-hidden" id="copy-status" role="status"></span></div>
+</section>
+</main>
+<footer class="container site-footer"><a class="brand" href="#top">IntriAdapt<span class="brand-period">.</span></a><a href="https://arxiv.org/abs/2610.24607" rel="noopener" target="_blank">Paper</a></footer>
+<dialog aria-labelledby="figure-caption" id="figure-dialog"><div class="dialog-content"><div class="dialog-toolbar"><span>IntriAdapt · Research figures</span><button aria-label="Close enlarged figure" id="close-figure" type="button">Close <span aria-hidden="true">×</span></button></div><div class="dialog-image-wrap"><img alt="" id="figure-full"/></div><div class="dialog-foot"><p id="figure-caption"></p><a id="figure-pdf" rel="noopener" target="_blank">Open vector PDF</a></div></div></dialog>
+</body>
+</html>
+
