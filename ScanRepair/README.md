@@ -12,6 +12,6 @@ there when the share link changes. The complete data archive is hosted
 externally and is not stored in this website repository.
 The Code button remains Coming Soon.
 
-The paper is the arXiv v12 edition: main text, references, then appendices A–H;
+The paper is the arXiv v13 edition: main text, references, then appendices A–H;
 its abstract links to this GitHub Pages address. Original CVPR sources are
 maintained separately. Third-party viewer licenses remain in `vendor/`.
